@@ -12,6 +12,10 @@
 
 Xiaojiao Zheng, Tianlu Chen, Aihua Zhao, Zhangchi Ning, Junliang Kuang, Shouli Wang, Yijun You, Yuqian Bao, Xiaojing Ma, Haoyong Yu, Jian Zhou, Miao Jiang, Mengci Li, Jieyi Wang, Xiaohui Ma, Shuiping Zhou, Yitao Li, Kun Ge, Cynthia Rajani, Guoxiang Xie, Cheng Hu, Yike Guo, Aiping Lu, Weiping Jia, Wei Jia. "Hyocholic acid species as novel biomarkers for metabolic disorders". *Nature Communications* 12, 1487 (2021). DOI: [10.1038/s41467-021-21744-w](https://doi.org/10.1038/s41467-021-21744-w). Europe PMC: [PMC7935989](https://europepmc.org/article/PMC/PMC7935989).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `41467_2021_21744_MOESM3_ESM.xlsx` (the Source Data file), sheet `FigS3e`: three side-by-side copies of the columns HL, HO, OD for all participants (A–C), men (E–G) and women (I–K). The labels come from sheets `Fig S1` and `FigS3a`, which have the same layout; `checks.py` item 1 confirms that each "all" column is the male column followed by the female one. The sheet has no title or unit. The CSV is a transcription (columns renamed `all_HL`, `male_HL`, ...). The supplementary text says: "Supplementary Fig. 3. Serum concentrations of total and individual HCA species for HL (n=585), HO (n=419), and OD (n=103) groups in the first cross-sectional study. Data are expressed as median with interquartile range." (Supplementary Information, `MOESM1`). The species shown in panel e is not stated in the files I have.
@@ -189,7 +193,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the National Natural Science Foundation of China (31972935), National Key R&D Program of China (2019YFA0802300), and grants-in-aid from Shanghai Municipal Commission of Science and Technology (Grant No. 18DZ2260200)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
